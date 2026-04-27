@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmanbefalinger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎬 DavidMovies</h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Søk etter en film...">
+            <button id="searchBtn">Søk</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Søkeresultat -->
+        <section id="results">
+            <h2>Søkeresultat</h2>
+            <div id="movieResult">
+                <h2 id="name"></h2>
+                <p id="release"></p>
+                <p id="genre"></p>
+                <p id="plot"></p>
+                <img id="poster" src="" alt="">
+            </div>
+        </section>
+
+        <!-- Hjemmeside anbefalinger -->
+        <section id="home">
+            <h2>Anbefalte filmer</h2>
+            <div class="movie-grid" id="homeRecommendations">
+                <h2 id="name1"></h2>
+                
+                <img id="poster1" src="" alt="">
+            </div>
+        </section>
+
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
